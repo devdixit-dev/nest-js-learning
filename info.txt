@@ -1,0 +1,24 @@
+Nest JS
+
+- make an app with NestFactory.create(AppModule) and add listening function
+- make an app module
+
+Imports:
+- This contain all modules that we're creating in entire project
+- Each module contains, services as providers and controllers
+
+Controllers:
+- make a controller class
+- add a constructor with private service and type as we created service
+- add method like Get, Post, Put, Patch, Delete
+
+Services:
+- add @Injectable with class service and inside of that class add methods like getHello, getAllData
+
+Command for create folder and module file
+- npx nest g module folder/file_module_name
+- npx nest g service file_name
+- npx nest g controller file_name
+
+For generate complete resource
+- npx nest g resource folder/file_name

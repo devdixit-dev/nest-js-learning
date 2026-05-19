@@ -5,9 +5,10 @@ import { ProfilesModule } from './profiles/profiles.module';
 import { DbModule } from './db/db.module';
 import { TasksService } from './tasks/tasks.service';
 import { TasksModule } from './tasks/tasks.module';
+import { CardsModule } from './cards/cards.module';
 
 @Module({
-  imports: [ProfilesModule, DbModule, TasksModule],
+  imports: [ProfilesModule, DbModule, TasksModule, CardsModule],
   controllers: [AppController],
   providers: [AppService, TasksService],
 })
